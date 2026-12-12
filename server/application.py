@@ -5,7 +5,7 @@ PORT = 8000
 
 class TestMe():
     def take_five(self):
-        return 4  # Обратите внимание: здесь 4, а не 5!
+        return 5
 
     def port(self):
         return PORT
