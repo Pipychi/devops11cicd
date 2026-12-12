@@ -18,4 +18,4 @@ jobs:
         with:
           context: ./server
           push: true
-          tags: ${{ secrets.DOCKER_USERNAME }}/devops13cicd:latest
+          tags: ${{ secrets.DOCKER_USERNAME }}/devops11cicd:latest
