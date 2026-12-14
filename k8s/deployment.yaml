@@ -11,6 +11,7 @@ spec:
     metadata:
       labels:
         app: cicd-app
+        version: v2
     spec:
       containers:
       - name: cicd-app
